@@ -31,23 +31,32 @@ data too (~1.2 GB); if you keep them, reinstalling into the same folder reuses t
 
 ## Install on Linux
 
-Ubuntu 22.04 or later, Fedora and Arch, 64-bit. Steam Deck works in desktop mode, not in game mode.
+Ubuntu 22.04 or later, Fedora and Arch, x86-64 (Intel/AMD). Steam Deck works in desktop mode, not in game mode.
 
 1. Download **[`NoxPerdita.AppImage`](https://github.com/srosellj/noxperdita-releases/releases/latest/download/NoxPerdita.AppImage)**
    (also in the latest `launcher-v…` release, next to `NoxPerdita.AppImage.sha256`).
 2. Make it executable: `chmod +x NoxPerdita.AppImage`, or right-click it in your file manager and
    allow executing it. Then open it.
-3. On first run it moves itself to `~/Applications`, adds **Nox Perdita** to your application menu and
-   installs the game to `~/.local/share/Nox Perdita`. It downloads the client and the game data
-   (~1.2 GB the first time; afterwards only what changed) and the button turns into **Play**.
+3. On first run it moves itself to `~/Applications` and adds **Nox Perdita** to your application menu.
+   It proposes to install the game in `~/.local/share/Nox Perdita`: press **Continue**, or change the
+   folder first. It then downloads the client and the game data (~1.2 GB the first time; afterwards
+   only what changed) and the button turns into **Play**.
 
 You do not need to install Mono or `libfuse2`: everything the client needs comes with it. The launcher
 keeps itself, the client and the data up to date on every start.
 
-To uninstall, delete `~/Applications/NoxPerdita.AppImage`. The downloaded game stays in
-`~/.local/share/Nox Perdita` until you delete that folder too.
+There is no uninstall button yet. To remove everything by hand, delete:
 
-### Something went wrong
+- `~/Applications/NoxPerdita.AppImage`
+- `~/.local/share/applications/noxperdita.desktop` (the menu entry)
+- `~/.local/share/icons/hicolor/256x256/apps/noxperdita.png` (its icon)
+- `~/.local/share/Nox Perdita` (the launcher's settings and log)
+- the game folder, if you chose another one than the proposed.
+
+## Something went wrong
 
 Click **Open log** in the launcher and attach `launcher.log` to your report. If the launcher
 cannot reach the update server, it still lets you play the version you already have.
+
+On Linux, if the AppImage does not start on a minimal install, install your distribution's `fuse3`
+package (it provides `fusermount3`) and try again.

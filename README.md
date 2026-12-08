@@ -2,7 +2,7 @@
 
 This repository only hosts what the launcher downloads. It has no code.
 
-## Install
+## Install on Windows
 
 1. Download **[`NoxPerdita-Setup.exe`](https://github.com/srosellj/noxperdita-releases/releases/latest/download/NoxPerdita-Setup.exe)**
    (the same file is in the latest `launcher-v…` release as `NoxPerdita-Setup-vX.Y.Z.exe`;
@@ -28,6 +28,24 @@ needs a new setup.
 
 **Settings → Apps → Nox Perdita → Uninstall.** It asks whether to delete the downloaded client and
 data too (~1.2 GB); if you keep them, reinstalling into the same folder reuses them.
+
+## Install on Linux
+
+Ubuntu 22.04 or later, Fedora and Arch, 64-bit. Steam Deck works in desktop mode, not in game mode.
+
+1. Download **[`NoxPerdita.AppImage`](https://github.com/srosellj/noxperdita-releases/releases/latest/download/NoxPerdita.AppImage)**
+   (also in the latest `launcher-v…` release, next to `NoxPerdita.AppImage.sha256`).
+2. Make it executable: `chmod +x NoxPerdita.AppImage`, or right-click it in your file manager and
+   allow executing it. Then open it.
+3. On first run it moves itself to `~/Applications`, adds **Nox Perdita** to your application menu and
+   installs the game to `~/.local/share/Nox Perdita`. It downloads the client and the game data
+   (~1.2 GB the first time; afterwards only what changed) and the button turns into **Play**.
+
+You do not need to install Mono or `libfuse2`: everything the client needs comes with it. The launcher
+keeps itself, the client and the data up to date on every start.
+
+To uninstall, delete `~/Applications/NoxPerdita.AppImage`. The downloaded game stays in
+`~/.local/share/Nox Perdita` until you delete that folder too.
 
 ### Something went wrong
 

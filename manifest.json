@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 39,
-  "publishedAt": "2026-12-11T19:00:43.6730599+00:00",
+  "version": 40,
+  "publishedAt": "2026-12-11T19:12:00.6305056+00:00",
   "launcher": {
     "version": "0.3.0",
     "minVersion": "0.1.0",
@@ -2946,9 +2946,9 @@
     },
     {
       "path": "data/mobtypes.txt",
-      "size": 28636,
-      "sha256": "2941aafc305bbe38b96393bb3e4b5236ee2770ea4182c80217afe312d56e0599",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v11/mobtypes.txt"
+      "size": 28637,
+      "sha256": "d8b54e4ebec7478ead712a54c8b1cafd2e60c219cb78656155ae0ddfc9722137",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v13/mobtypes.txt"
     },
     {
       "path": "data/multi.idx",

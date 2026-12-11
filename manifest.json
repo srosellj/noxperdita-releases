@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 38,
-  "publishedAt": "2026-12-08T19:47:44.102178+00:00",
+  "version": 39,
+  "publishedAt": "2026-12-11T19:00:43.6730599+00:00",
   "launcher": {
     "version": "0.3.0",
     "minVersion": "0.1.0",
@@ -870,9 +870,9 @@
     },
     {
       "path": "data/Body.def",
-      "size": 4043,
-      "sha256": "2fbd408fcc96d1c0b382c4fd5c4efc798e2e5093e59a14ed6be9146b4a81cdab",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v1/Body.def"
+      "size": 4025,
+      "sha256": "81a202672ed327544667d5b16211e54df69091bfe6d4d4117c2386a4248bdaa9",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v12/Body.def"
     },
     {
       "path": "data/Bodyconv.def",

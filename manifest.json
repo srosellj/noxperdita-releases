@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 42,
-  "publishedAt": "2026-12-16T11:56:06.5642307+00:00",
+  "version": 43,
+  "publishedAt": "2026-12-23T11:14:52.2833762+00:00",
   "launcher": {
     "version": "0.3.0",
     "minVersion": "0.1.0",
@@ -19,8 +19,8 @@
     {
       "path": "client/ClassicUO.exe",
       "size": 201216,
-      "sha256": "9fb7087f2642cb2569fc05fb5513c3d21efafdc02371e609f1ab464beb1206c1",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.21/ClassicUO.exe"
+      "sha256": "439eb6687e4b6455b99a510f6702b0488088facaa3925175225a6608924dd7c5",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.22/ClassicUO.exe"
     },
     {
       "path": "client/ClassicUO.exe.config",
@@ -798,9 +798,9 @@
     },
     {
       "path": "client/cuo.dll",
-      "size": 14886912,
-      "sha256": "c325f3dbe09782ef93b4464f5cfbcffd0c6cc271e3aebc56d1a6cbd4c6f40cea",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.21/cuo.dll"
+      "size": 14892032,
+      "sha256": "934ed74dfa917f006ad43b51fb88e7f8a9a7a6129ff4ba777c9cd281e5072248",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.22/cuo.dll"
     },
     {
       "path": "client/cuoapi.dll",
@@ -2802,15 +2802,15 @@
     },
     {
       "path": "data/art.mul",
-      "size": 132704208,
-      "sha256": "c23f53585c43c15fda1c16fcc5c90794e7fa84d697c7d4a791bee5dd64b64dd2",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v1/art.mul"
+      "size": 132715758,
+      "sha256": "4f691b74aee62bfb9294227e27083caaca24826040251707e655e276327871d4",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v16/art.mul"
     },
     {
       "path": "data/artidx.mul",
       "size": 982608,
-      "sha256": "18ef96d43d6f7a82369ef076b2bb533bc2153b8f463f928e17e0a2056cb84735",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v1/artidx.mul"
+      "sha256": "eb6ed02c4111c57a8b6896c78f20d3c78d85053315d273e49c3fa7e82b2a53e3",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v16/artidx.mul"
     },
     {
       "path": "data/desktop.nwb",
@@ -3079,8 +3079,8 @@
     {
       "path": "data/staidx0.mul",
       "size": 5505024,
-      "sha256": "5caf669c9160ae9336d4d2e42df1af0a8a500f7b6e3d44c89eec1c1048262db1",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v1/staidx0.mul"
+      "sha256": "6fa07c05ce4da6af04818a8cfaddda131ef9356a04bf35df0f5e836a77d0baf0",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v16/staidx0.mul"
     },
     {
       "path": "data/stairs.txt",
@@ -3091,8 +3091,8 @@
     {
       "path": "data/statics0.mul",
       "size": 22632505,
-      "sha256": "1ba05877f4684c7b135c56b1811bc304b1c1886a607ff827d202264f688561ef",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v1/statics0.mul"
+      "sha256": "4c65f0dc5b5688da950ed1df8132a08d1138ee14d3ffee91058e0ec016f77f41",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v16/statics0.mul"
     },
     {
       "path": "data/stitchin.def",
@@ -3139,8 +3139,8 @@
     {
       "path": "data/tiledata.mul",
       "size": 3188736,
-      "sha256": "d96dc65883ea45bf2042eb5397013cbcbb675720802cdb2a170c869d6b6c634e",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v10/tiledata.mul"
+      "sha256": "40b991c6c0ae0b412aece2848dbbea9529ac2a71109c7195ccf295191a2f2671",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/data-v16/tiledata.mul"
     },
     {
       "path": "data/unifont.mul",
@@ -3263,8 +3263,8 @@
       {
         "path": "client/ClassicUO.exe",
         "size": 201216,
-        "sha256": "280639d908ed155804624afebc6c1370dba62c442224794f2c7399a3149a465d",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.21/linux__ClassicUO.exe"
+        "sha256": "c9fb1818b4c5a19fa26277d053bc71accd520b5f5b63974a1165f10aa4b6f342",
+        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.22/linux__ClassicUO.exe"
       },
       {
         "path": "client/ClassicUO.exe.config",
@@ -4120,9 +4120,9 @@
       },
       {
         "path": "client/cuo.so",
-        "size": 15148544,
-        "sha256": "3ba300c03ae473b3737e1aa1eebaa150584782b450cbd8915ce3cbd670b5a5dd",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.21/linux__cuo.so"
+        "size": 15152656,
+        "sha256": "510a20b2ab6bdd084be93d1c7e3e479fa5b942d7c171543431d6a5cb033d9138",
+        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.22/linux__cuo.so"
       },
       {
         "path": "client/cuoapi.dll",

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": 45,
-  "publishedAt": "2026-12-24T13:11:18.9328993+00:00",
+  "version": 46,
+  "publishedAt": "2026-12-24T14:00:54.8314638+00:00",
   "launcher": {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "minVersion": "0.1.0",
-    "url": "https://github.com/srosellj/noxperdita-releases/releases/download/launcher-v0.3.0/NoxPerdita.exe",
-    "size": 36963840,
-    "sha256": "2de7598e870c91106f607203ae928db336850a69f6643781fa8d415050cb9f77"
+    "url": "https://github.com/srosellj/noxperdita-releases/releases/download/launcher-v0.3.1/NoxPerdita.exe",
+    "size": 36963328,
+    "sha256": "2ad6b760ea4c261400674adbb39d61a979462c91251ee594f6a79b771563437e"
   },
   "shard": {
     "host": "shard.noxperdita.com",
@@ -19,8 +19,8 @@
     {
       "path": "client/ClassicUO.exe",
       "size": 201216,
-      "sha256": "ffd663870e87ced15cda4190ff39bdb8518e1cf206b29aab97166d32114eeb18",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.24/ClassicUO.exe"
+      "sha256": "f392881564212c6bfc9ca94f909b6618efa5e5f9cd6710800e89d1afd3e7338f",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.25/ClassicUO.exe"
     },
     {
       "path": "client/ClassicUO.exe.config",
@@ -587,168 +587,6 @@
       "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.20/Data__Client__NoxPerdita-Dungeons.csv"
     },
     {
-      "path": "client/Data/Plugins/Assistant/FastColoredTextBox.dll",
-      "size": 270336,
-      "sha256": "7558bfd311a759872abbd22a9e2cd548e8f8cd8b0637636a0d846887459375a2",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__FastColoredTextBox.dll"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.CHS",
-      "size": 20348,
-      "sha256": "ea2f8f2b5d0ad41b2868beff892354b923ee7d0b454ec1bcd40edbb4e68b3c50",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.CHS"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.PTB",
-      "size": 16039,
-      "sha256": "a865b6607d14af69d8b3155739e54f2d6052ceaab6348156130aa839bc2d90b9",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.PTB"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.bg",
-      "size": 15247,
-      "sha256": "fb882cbbbb5beafaf00612cc67fa9dd653cbd1259cd728b9c0d79ce2c82614dc",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.bg"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.cht",
-      "size": 20494,
-      "sha256": "a40adf0c0c93c4b442e7e54c692441cc5cf049dfecc0efb387c0b24246cef728",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.cht"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.deu",
-      "size": 25207,
-      "sha256": "1c178ed72ef114da9f515eba125d38a03de941d83fcdc606810f285f22c0a355",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.deu"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.enu",
-      "size": 30977,
-      "sha256": "d37250f31bc8d9091589422557648100199310a1fe4f13245532b92f7c39310f",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.enu"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.esp",
-      "size": 15575,
-      "sha256": "372e9a083d328516b5327aadba566c1a254fb4891ec6d21901304690eb2b1554",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.esp"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.ita",
-      "size": 15276,
-      "sha256": "fb6481b9a4517f3f5a7082336dfbb83b7d4cfb8e5f59c8de6b423d43d8e2ff62",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.ita"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.pl",
-      "size": 22005,
-      "sha256": "2a626775090c9a45bcef75be93000c4b9171f3097f1fa5f27a06c0cc792535b1",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.pl"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.rus",
-      "size": 32914,
-      "sha256": "888857ac2c8db9e5630f13f37575f91a0803e93afeec267b0c34264a349cc6e8",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.rus"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.swe",
-      "size": 22064,
-      "sha256": "65df3bb1c01ba6198737d877f9d56b8998123c0c75057abc903b60e5bd9778de",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.swe"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Language/Razor_lang.tur",
-      "size": 18218,
-      "sha256": "7a31865dd22497850f2486ff840fe154972479c43824231921dabb4bc3263958",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.tur"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Razor.exe",
-      "size": 1638400,
-      "sha256": "9251f5e9873ee454a240764a1c6525843d53090a5c77b6528897f07bab700c54",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Razor.exe"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/Razor.exe.config",
-      "size": 1213,
-      "sha256": "b233f6d17de94fe5b52bc29133fbff3e35ac83d10405645daf91109f226a7640",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Razor.exe.config"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/animdata.csv",
-      "size": 10151,
-      "sha256": "d9418ed26d11d688f0124c47dd02fd71dd409fde4b2a92ced43d92d6c6f1c465",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__animdata.csv"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/counters.xml",
-      "size": 3173,
-      "sha256": "f64699ac31e0c001304137db66619bb66d3561a4ec1bd77daf1be4f8efb03384",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__counters.xml"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/cuoapi.dll",
-      "size": 18432,
-      "sha256": "fd61b0f5fa22082d87ef37726d75c72a864a62aedd47061b1eac9c02c77e3b00",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__cuoapi.dll"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/doors.xml",
-      "size": 2038,
-      "sha256": "5e66a53e19ca82175632d427b93fd7f882ad8d1272c682bbc023b81806118119",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__doors.xml"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/guardlines.def",
-      "size": 2836,
-      "sha256": "d262f1a9bed7123c52144e55c249ca5eaed173ee1ad3167fd04eca71e89cd5e7",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__guardlines.def"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/items.xml",
-      "size": 465044,
-      "sha256": "a5eef54b0b73ad54820a8562b6db80ca4aa9e6e822bcab6f6b510eacd50daf68",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__items.xml"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/license.txt",
-      "size": 3971,
-      "sha256": "49dba750d453d404a67155f8c55c3158946baa13d5295dfd780f1fa186c6ae03",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__license.txt"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/overrides.def",
-      "size": 329,
-      "sha256": "049bb2526dacba0f2708a12d550f49a9882268d48a6ece8ce356ed959a9505da",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__overrides.def"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/spells.def",
-      "size": 8222,
-      "sha256": "172c6647684a1ba6859ba14b15ace29d19bf97a22ab7dde4231ba62770fa6821",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__spells.def"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/unrar.dll",
-      "size": 224888,
-      "sha256": "7f0429f1f7201b8666a8e673a7e402e92417e664694ed4877e569373188b3154",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__unrar.dll"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/uorguardlines.def",
-      "size": 2892,
-      "sha256": "a2f7efa5075fe823b8b6968478ee63c98108f7a84b4cf2fa697650858c671470",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__uorguardlines.def"
-    },
-    {
-      "path": "client/Data/Plugins/Assistant/zlib.dll",
-      "size": 165944,
-      "sha256": "274c65e40ca98fab5045489a809e025f27c2a92a73cb50b8c15ac2753137808e",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__zlib.dll"
-    },
-    {
       "path": "client/FAudio.dll",
       "size": 340358,
       "sha256": "6712e5affbd1ab0c4f819f0711e70c4a5b7ddbaee82b5c051b8a773c20261061",
@@ -798,9 +636,9 @@
     },
     {
       "path": "client/cuo.dll",
-      "size": 15089152,
-      "sha256": "efab9197062e9acbcc21136c5c534582ac93d603ea91e765b22e446cfc6b4619",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.24/cuo.dll"
+      "size": 14970880,
+      "sha256": "5b20b643975586d33364bc69af199fcd6786493575d717a4264acbccd39ffd32",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.25/cuo.dll"
     },
     {
       "path": "client/cuoapi.dll",
@@ -3235,11 +3073,11 @@
   ],
   "linux": {
     "launcher": {
-      "version": "0.3.0",
+      "version": "0.3.1",
       "minVersion": "0.3.0",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/launcher-v0.3.0/NoxPerdita.AppImage",
-      "size": 13740536,
-      "sha256": "f49561bd3bf913a9388eee960b862df74ea1ed3ed5654256b8199de772a42e12"
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/launcher-v0.3.1/NoxPerdita.AppImage",
+      "size": 13736440,
+      "sha256": "a73fd571a9cdc1083b67c774ef22822514d2932e20ba8ee050b97b59610cb314"
     },
     "files": [
       {
@@ -3263,8 +3101,8 @@
       {
         "path": "client/ClassicUO.exe",
         "size": 201216,
-        "sha256": "191f05d5c90b8ce4791f8d09b163005e4c29a19e038d623af5039cf367112aa9",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.24/linux__ClassicUO.exe"
+        "sha256": "0c274a6265570b4b66143c73cf9ce7be624bd9e2b04be7ba46cc4beb29fa7ffd",
+        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.25/linux__ClassicUO.exe"
       },
       {
         "path": "client/ClassicUO.exe.config",
@@ -3831,168 +3669,6 @@
         "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.20/linux__Data__Client__NoxPerdita-Dungeons.csv"
       },
       {
-        "path": "client/Data/Plugins/Assistant/FastColoredTextBox.dll",
-        "size": 270336,
-        "sha256": "7558bfd311a759872abbd22a9e2cd548e8f8cd8b0637636a0d846887459375a2",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__FastColoredTextBox.dll"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.CHS",
-        "size": 20348,
-        "sha256": "ea2f8f2b5d0ad41b2868beff892354b923ee7d0b454ec1bcd40edbb4e68b3c50",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.CHS"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.PTB",
-        "size": 16039,
-        "sha256": "a865b6607d14af69d8b3155739e54f2d6052ceaab6348156130aa839bc2d90b9",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.PTB"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.bg",
-        "size": 15247,
-        "sha256": "fb882cbbbb5beafaf00612cc67fa9dd653cbd1259cd728b9c0d79ce2c82614dc",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.bg"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.cht",
-        "size": 20494,
-        "sha256": "a40adf0c0c93c4b442e7e54c692441cc5cf049dfecc0efb387c0b24246cef728",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.cht"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.deu",
-        "size": 25207,
-        "sha256": "1c178ed72ef114da9f515eba125d38a03de941d83fcdc606810f285f22c0a355",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.deu"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.enu",
-        "size": 30977,
-        "sha256": "d37250f31bc8d9091589422557648100199310a1fe4f13245532b92f7c39310f",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.enu"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.esp",
-        "size": 15575,
-        "sha256": "372e9a083d328516b5327aadba566c1a254fb4891ec6d21901304690eb2b1554",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.esp"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.ita",
-        "size": 15276,
-        "sha256": "fb6481b9a4517f3f5a7082336dfbb83b7d4cfb8e5f59c8de6b423d43d8e2ff62",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.ita"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.pl",
-        "size": 22005,
-        "sha256": "2a626775090c9a45bcef75be93000c4b9171f3097f1fa5f27a06c0cc792535b1",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.pl"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.rus",
-        "size": 32914,
-        "sha256": "888857ac2c8db9e5630f13f37575f91a0803e93afeec267b0c34264a349cc6e8",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.rus"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.swe",
-        "size": 22064,
-        "sha256": "65df3bb1c01ba6198737d877f9d56b8998123c0c75057abc903b60e5bd9778de",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.swe"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Language/Razor_lang.tur",
-        "size": 18218,
-        "sha256": "7a31865dd22497850f2486ff840fe154972479c43824231921dabb4bc3263958",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Language__Razor_lang.tur"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Razor.exe",
-        "size": 1638400,
-        "sha256": "9251f5e9873ee454a240764a1c6525843d53090a5c77b6528897f07bab700c54",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Razor.exe"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/Razor.exe.config",
-        "size": 1213,
-        "sha256": "b233f6d17de94fe5b52bc29133fbff3e35ac83d10405645daf91109f226a7640",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__Razor.exe.config"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/animdata.csv",
-        "size": 10151,
-        "sha256": "d9418ed26d11d688f0124c47dd02fd71dd409fde4b2a92ced43d92d6c6f1c465",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__animdata.csv"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/counters.xml",
-        "size": 3173,
-        "sha256": "f64699ac31e0c001304137db66619bb66d3561a4ec1bd77daf1be4f8efb03384",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__counters.xml"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/cuoapi.dll",
-        "size": 18432,
-        "sha256": "fd61b0f5fa22082d87ef37726d75c72a864a62aedd47061b1eac9c02c77e3b00",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__cuoapi.dll"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/doors.xml",
-        "size": 2038,
-        "sha256": "5e66a53e19ca82175632d427b93fd7f882ad8d1272c682bbc023b81806118119",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__doors.xml"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/guardlines.def",
-        "size": 2836,
-        "sha256": "d262f1a9bed7123c52144e55c249ca5eaed173ee1ad3167fd04eca71e89cd5e7",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__guardlines.def"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/items.xml",
-        "size": 465044,
-        "sha256": "a5eef54b0b73ad54820a8562b6db80ca4aa9e6e822bcab6f6b510eacd50daf68",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__items.xml"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/license.txt",
-        "size": 3971,
-        "sha256": "49dba750d453d404a67155f8c55c3158946baa13d5295dfd780f1fa186c6ae03",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__license.txt"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/overrides.def",
-        "size": 329,
-        "sha256": "049bb2526dacba0f2708a12d550f49a9882268d48a6ece8ce356ed959a9505da",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__overrides.def"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/spells.def",
-        "size": 8222,
-        "sha256": "172c6647684a1ba6859ba14b15ace29d19bf97a22ab7dde4231ba62770fa6821",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__spells.def"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/unrar.dll",
-        "size": 224888,
-        "sha256": "7f0429f1f7201b8666a8e673a7e402e92417e664694ed4877e569373188b3154",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__unrar.dll"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/uorguardlines.def",
-        "size": 2892,
-        "sha256": "a2f7efa5075fe823b8b6968478ee63c98108f7a84b4cf2fa697650858c671470",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__uorguardlines.def"
-      },
-      {
-        "path": "client/Data/Plugins/Assistant/zlib.dll",
-        "size": 165944,
-        "sha256": "274c65e40ca98fab5045489a809e025f27c2a92a73cb50b8c15ac2753137808e",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.1/Data__Plugins__Assistant__zlib.dll"
-      },
-      {
         "path": "client/FNA.dll.config",
         "size": 839,
         "sha256": "7a92c76fb9ac7b7df59106160af210445d760f95417785a805df184504928b89",
@@ -4120,9 +3796,9 @@
       },
       {
         "path": "client/cuo.so",
-        "size": 15322624,
-        "sha256": "a33c8c1180944355de31dc9bafb60c4c3f5f0a08faf20240e7d87d37f42eff4d",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.24/linux__cuo.so"
+        "size": 15194960,
+        "sha256": "aac34aa7d9c55709a3274be555f1b39a827818016447606a6b03dfbce2087812",
+        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.25/linux__cuo.so"
       },
       {
         "path": "client/cuoapi.dll",

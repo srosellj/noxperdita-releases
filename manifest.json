@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 47,
-  "publishedAt": "2026-12-30T23:06:14.0109979+00:00",
+  "version": 48,
+  "publishedAt": "2027-01-01T00:26:01.7363094+00:00",
   "launcher": {
     "version": "0.3.1",
     "minVersion": "0.1.0",
@@ -19,8 +19,8 @@
     {
       "path": "client/ClassicUO.exe",
       "size": 201216,
-      "sha256": "0a783d1c88bd1908e13bd4a0d64c11dd7151449dc53138c7fd3bf02b8b43be04",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.26/ClassicUO.exe"
+      "sha256": "c5e4e500fdb0a9776e03f9969fa40cb454e4d515b34f3cb599b4af5e794bf152",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.27/ClassicUO.exe"
     },
     {
       "path": "client/ClassicUO.exe.config",
@@ -636,9 +636,9 @@
     },
     {
       "path": "client/cuo.dll",
-      "size": 15104000,
-      "sha256": "aaa988587ec21eba533d73bd543552ff2c5ff001ed9da35afe829a6a784f9288",
-      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.26/cuo.dll"
+      "size": 15101440,
+      "sha256": "11535917dff3ec17c658c9bb353767bea40a490f67a183c5618fa9f778065917",
+      "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.27/cuo.dll"
     },
     {
       "path": "client/cuoapi.dll",
@@ -3101,8 +3101,8 @@
       {
         "path": "client/ClassicUO.exe",
         "size": 201216,
-        "sha256": "43cfe20a1cbb05bb3ce9018c9b5af04cda076444084a0c5e72c58f58f9a1aaa3",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.26/linux__ClassicUO.exe"
+        "sha256": "2492e9c112934630f6341aee5750775f2e5879db4e05cb1ef86230378d507f1b",
+        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.27/linux__ClassicUO.exe"
       },
       {
         "path": "client/ClassicUO.exe.config",
@@ -3796,9 +3796,9 @@
       },
       {
         "path": "client/cuo.so",
-        "size": 15315424,
-        "sha256": "e4cd56e53dc68dfe473db344466bd84579c7d34d0e892a8e78a0999d1cb2f02a",
-        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.26/linux__cuo.so"
+        "size": 15311312,
+        "sha256": "c0ad465cb1b867dcc25f779afd71b3612a033b586aeea7b2ab0daf6fde199ff5",
+        "url": "https://github.com/srosellj/noxperdita-releases/releases/download/client-v0.1.27/linux__cuo.so"
       },
       {
         "path": "client/cuoapi.dll",
